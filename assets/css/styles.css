@@ -790,6 +790,10 @@ img {
     justify-content: start
 }
 
+.footer .social {
+    display: none
+}
+
 .social-link {
     display: inline-flex;
     align-items: center;
@@ -940,6 +944,30 @@ img {
     .section {
         width: 92vw;
         padding: 44px 0
+    }
+
+    .how {
+        padding: 42px 0 38px;
+        background: linear-gradient(180deg, #fffdfa 0%, #fff8ef 52%, #f5deb4 100%);
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw)
+    }
+
+    .how::before {
+        display: none
+    }
+
+    .how::after {
+        background:
+            radial-gradient(circle at 50% 0%, rgba(255, 255, 255, .42), transparent 38%),
+            radial-gradient(circle at 50% 62%, rgba(216, 161, 61, .05), transparent 34%),
+            radial-gradient(circle at 50% 96%, rgba(216, 161, 61, .04), transparent 30%)
+    }
+
+    .how > * {
+        width: 92vw;
+        max-width: 100%
     }
 
     .steps {
